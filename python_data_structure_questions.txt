@@ -1,0 +1,47 @@
+
+1. ✅ Build a Student Scorecard (List + Dictionary + Input + if-else)
+Problem:
+Take input for 3 students. For each student, input their name and marks in 3 subjects.
+Then:
+- Calculate the average marks
+- Print whether each student passed (average ≥ 40) or failed
+
+💡 Use a list to store names, a dictionary to store scores, and if-else for pass/fail logic.
+
+2. ✅ Unique Cities Tracker (Set + Input)
+Problem:
+Ask the user to enter 10 city names (some may be repeated).
+- Use a set to store unique city names
+- Print the number of unique cities entered
+- Then display them alphabetically
+
+💡 Teaches set usage and uniqueness logic.
+
+3. ✅ Fruit Basket Checker (Tuple + Input + if-else)
+Problem:
+Store a tuple of fruits:
+fruits = ("apple", "banana", "orange", "grapes")
+Ask the user to enter a fruit name, and check:
+- If it’s in the basket, print "Available"
+- Else, print "Not Available"
+
+💡 Demonstrates tuple searching and conditional checks.
+
+4. ✅ Word Frequency  Counter (Dictionary)
+Problem:
+Take a sentence from the user.
+- Split the sentence into words
+- Use a dictionary to count how many times each word appears
+- Print the frequency of each word
+
+💡 A great way to teach loops, dictionaries, and split().
+
+5. ✅ Find Common Hobbies Between Friends (Set Operations)
+Problem:
+Ask two users to input their 3 favorite hobbies (comma-separated).
+- Convert them to sets
+- Print:
+  - Hobbies both have in common
+  - Hobbies unique to each person
+
+💡 Introduces intersection(), difference(), and user input handling.
